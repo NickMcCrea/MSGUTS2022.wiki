@@ -18,7 +18,7 @@
 
 
 
-* requestjoin:name
+* requestjoin:name  (name should be a short string display name unique to your bot). 
 * moveto:posX,posY
 * fire:
 * facedirection:direction (where direction can be n,s,e,w,ne,nw,se,sw)
@@ -30,8 +30,8 @@
 
 * playerjoined:name,posX,posY
 * playerupdate:posX,posY,health,ammo,hasKey
-* nearbywalls:posX,posY,posX,posY,posX,posY.....
-* nearbyfloors:posX,posY,posX,posY,posX,posY....
+* nearbywalls:posX,posY,posX,posY,posX,posY.....  (posX,posY pairs will repeat for every nearby wall segment)
+* nearbyfloors:posX,posY,posX,posY,posX,posY....  (posX,posY pairs will repeat for every nearby floor segment)
 * nearbyitem:itemType,posX,posY
 * nearbyplayer:name,posX,posY
 * exit:posX,posY
