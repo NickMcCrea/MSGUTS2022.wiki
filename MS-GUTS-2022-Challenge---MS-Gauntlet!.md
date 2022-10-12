@@ -11,7 +11,7 @@
 # What You Need to Do
 
 * Grab the server / sample bot from the repo. 
-* ** READ THESE INSTRUCTIONS **
+* **READ THESE INSTRUCTIONS**
 * Write a bot in a language that supports UDP (i.e. almost any). 
 * Use the network API to spawn a character on the server. 
 * Use the information the server provides about the environment to navigate your way around.
