@@ -10,7 +10,7 @@
 
 # What You Need to Do
 
-* Grab the server / sample bot from the repo. Running the server may need you to install dotnet core 6 for your platform (e.g. Linux / Mac) - [.NET 6.0](https://dotnet.microsoft.com/en-us/download/dotnet/6.0)
+* Grab the server / sample bot from the repo. Running the server may need you to install dotnet core 6 for your platform (e.g. Linux / Mac) - [.NET 6.0](https://dotnet.microsoft.com/en-us/download/dotnet/6.0) > .NET Runtime 6.0.10
   * Once installed on MacOS/Linux: dotnet <path/to/MSGauntlet.ddl>
 * **READ THESE INSTRUCTIONS**
 * Write a bot in a language that supports UDP (i.e. almost any). 
