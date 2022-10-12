@@ -30,7 +30,14 @@ The dungeon is randomly generated, and contains a number of items:
 [[https://github.com/NickMcCrea/MSGUTS2022/blob/ac752cbfe681474d859cbe9cd1a2655b5e046141/WikiImages/dungeon.PNG]]
 
 
+# Understanding the World
 
+* Dungeons are composed of floor tiles and wall tiles. 
+* The server informs clients of nearby dungeon tiles, in a radius around the player.
+* Dungeon tiles are 8x8 in size. 
+* The X,Y coordinates are the center of the tile. 
+
+[[https://github.com/NickMcCrea/MSGUTS2022/blob/355ae4380cb4017b44cd84893f19f750e95f4e7b/WikiImages/warrior.PNG]]
 
 # API
 
