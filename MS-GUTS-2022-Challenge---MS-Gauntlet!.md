@@ -10,7 +10,7 @@
 
 # What You Need to Do
 
-* Grab the server / sample bot from the repo. 
+* Grab the server / sample bot from the repo. Running the server may need you to install dotnet core 6 for your platform (e.g. Linux / Mac)
 * **READ THESE INSTRUCTIONS**
 * Write a bot in a language that supports UDP (i.e. almost any). 
 * Use the network API to spawn a character on the server. 
