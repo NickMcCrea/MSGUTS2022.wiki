@@ -12,25 +12,24 @@
 # API
 
 
+## Client to server
 
-* Client to server
+* requestjoin:name
+* moveto:posX,posY
+* fire:
+* turnto:
+* facedirection:
+* stop:
 
-requestjoin:name
-moveto:posX,posY
-fire:
-turnto:
-facedirection:
-stop:
+## Server to client
 
-* Server to client
-
-playerjoined:name,posX,posY
-playerupdate:posX,posY,health,ammo,hasKey
-nearbywalls:posX,posY,posX,posY,posX,posY.....
-nearbyfloors:posX,posY,posX,posY,posX,posY....
-nearbyitem:itemType,posX,posY
-nearbyplayer:name,posX,posY
-exit:posX,posY
+* playerjoined:name,posX,posY
+* playerupdate:posX,posY,health,ammo,hasKey
+* nearbywalls:posX,posY,posX,posY,posX,posY.....
+* nearbyfloors:posX,posY,posX,posY,posX,posY....
+* nearbyitem:itemType,posX,posY
+* nearbyplayer:name,posX,posY
+* exit:posX,posY
 
 
 
