@@ -13,7 +13,9 @@
 
 1. Write a bot in a language that supports UDP (i.e. almost any). 
 2. Use the network API to spawn a character on the server. 
-
+3. Use the information the server provides about the environment to navigate your way around.
+4. Survive, battle your enemies, collect treasure.
+5. Find your respective key, then head to the exit! 
 
 # API
 
