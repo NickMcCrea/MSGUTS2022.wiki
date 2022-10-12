@@ -49,7 +49,7 @@ The dungeon is randomly generated, and contains a number of items:
 
 
 * requestjoin:name  (name should be a short string display name unique to your bot). 
-* moveto:posX,posY
+* moveto:posX,posY (this will attempt to move in a straight line, no pathfinding)
 * fire:
 * facedirection:direction (where direction can be n,s,e,w,ne,nw,se,sw)
 * movedirection:direction (where direction can be n,s,e,w,ne,nw,se,sw)
