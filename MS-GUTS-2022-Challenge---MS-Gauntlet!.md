@@ -70,7 +70,14 @@ The dungeon is randomly generated, and contains a number of items:
 
 # Judging Criteria
 
+* The game is scored - your final score will be a combination of treasure collected, time to find the exit, and number of kills. 
+* We reserve the right to reward particularly insane / amusing strategies.
 
 
 # Tips
 
+* The key challenge here is navigation. Your bot will have only limited information about the world around it.
+* You could build up a more complete picture of the dungeon by wandering and storing / remembering what you see. 
+* Visualise what your bot is doing! It really helps...
+
+[[https://github.com/NickMcCrea/MSGUTS2022/blob/c6f2fc33f0da0ca451d3295bf34389f3de6302e4/WikiImages/botNavigation.PNG]]
