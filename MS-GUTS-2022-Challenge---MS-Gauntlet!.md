@@ -9,6 +9,12 @@
  
 [[https://github.com/NickMcCrea/MSGUTS2022/blob/ac752cbfe681474d859cbe9cd1a2655b5e046141/WikiImages/StartScreen.PNG]]
 
+# What You Need to Do
+
+1. Write a bot in a language that supports UDP (i.e. almost any). 
+2. Use the network API to spawn a character on the server. 
+
+
 # API
 
 * Messages are simple string format - "messagetype:argument1,argument2,argument3..."
