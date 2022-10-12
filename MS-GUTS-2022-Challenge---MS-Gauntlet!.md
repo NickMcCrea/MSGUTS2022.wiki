@@ -2,9 +2,6 @@
 
 ### Build an AI Bot to compete in MS Gauntlet, a retro-styled game inspired by the 1980s classic 
 
-[[http://www.co-optimus.com/images/upload/image/reviews/Gauntlet/Gauntlet1985.jpg]]
-
-
 * Build your bot in any language that supports UDP socket communication.
 * Control your bot via an API, and receive information about the world from the server. 
 * Survive, find treasure and get to the exit!
