@@ -46,6 +46,8 @@ The dungeon is randomly generated, and contains a number of items:
 
 * Messages are simple string format - "messagetype:argument1,argument2,argument3..."
 * Messages are sent via UDP. This is a connection-less protocol, that does not guarantee delivery or order. 
+* Connections to port 11000.
+  * Note: This will be localhost 127.0.0.1 on your local machine - however address and port should be parameters as these will be different during the challenge phase when connecting to our server.
 
 ## Client to Server Messages - commands the client can send to the server
 
