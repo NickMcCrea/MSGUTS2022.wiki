@@ -34,6 +34,7 @@ The dungeon is randomly generated, and contains a number of items:
 
 * Dungeons are composed of floor tiles and wall tiles. 
 * The server informs clients of nearby dungeon tiles, in a radius around the player.
+* The server informs clients of nearby items (keys, food, ammo, players, exit). 
 * Dungeon tiles are 8x8 in size. 
 * The X,Y coordinates are the center of the tile. 
 
