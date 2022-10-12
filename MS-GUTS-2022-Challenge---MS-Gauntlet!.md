@@ -20,7 +20,14 @@
 
 # The Dungeon
 
+* The dungeon is randomly generated, and contains a number of items:
+1. Food. Increases health if picked up.
+2. Ammo. 
+3. Colour coded keys, one per player.
+4. An exit!
+
 [[https://github.com/NickMcCrea/MSGUTS2022/blob/ac752cbfe681474d859cbe9cd1a2655b5e046141/WikiImages/dungeon.PNG]]
+
 
 
 # API
