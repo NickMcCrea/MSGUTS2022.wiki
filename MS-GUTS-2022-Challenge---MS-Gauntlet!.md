@@ -8,13 +8,12 @@
 * Survive, find treasure and get to the exit!
  
 
-# 
 
 # API
 
 
 
-** Client to server
+* Client to server
 
 requestjoin:name
 moveto:posX,posY
@@ -23,7 +22,7 @@ turnto:
 facedirection:
 stop:
 
-** Server to client
+* Server to client
 
 playerjoined:name,posX,posY
 playerupdate:posX,posY,health,ammo,hasKey
