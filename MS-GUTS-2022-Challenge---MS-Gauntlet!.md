@@ -72,6 +72,7 @@ The dungeon is randomly generated, and contains a number of items:
 
 # Judging Criteria
 
+* We will hold a competition at the end of the hackathon to determine our greatest dungeon crawlers, with heats / final depending on the number of contestants.
 * The game is scored - your final score will be a combination of treasure collected, time to find the exit, and number of kills. 
 * We reserve the right to reward particularly insane / amusing strategies.
 
