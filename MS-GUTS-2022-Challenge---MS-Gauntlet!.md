@@ -16,12 +16,15 @@
 
 ## Client to Server Messages - commands the client can send to the server
 
+
+
 * requestjoin:name
 * moveto:posX,posY
 * fire:
-* turnto:
-* facedirection:
+* facedirection:direction (where direction can be n,s,e,w,ne,nw,se,sw)
+* movedirection:direction (where direction can be n,s,e,w,ne,nw,se,sw)
 * stop:
+
 
 ## Server to Client Messages - information the server sends to clients
 
