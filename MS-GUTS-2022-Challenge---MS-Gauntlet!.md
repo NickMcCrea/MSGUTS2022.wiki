@@ -11,8 +11,10 @@
 
 # API
 
+* Messages are simple string format - "messagetype:argument1,argument2,argument3..."
+* Messages are sent via UDP. This is a connection-less protocol, that does not guarantee delivery or order. 
 
-## Client to server
+## Client to Server Messages - commands the client can send to the server
 
 * requestjoin:name
 * moveto:posX,posY
@@ -21,7 +23,7 @@
 * facedirection:
 * stop:
 
-## Server to client
+## Server to Client Messages - information the server sends to clients
 
 * playerjoined:name,posX,posY
 * playerupdate:posX,posY,health,ammo,hasKey
