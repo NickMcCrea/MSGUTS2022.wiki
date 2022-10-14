@@ -11,7 +11,7 @@
 # What You Need to Do
 
 * Grab the server / sample bot from the repo. Running the server may need you to install dotnet core 6 for your platform (e.g. Linux / Mac) - [.NET 6.0](https://dotnet.microsoft.com/en-us/download/dotnet/6.0) > .NET Runtime 6.0.10
-  * Once installed on MacOS/Linux: dotnet <path/to/MSGauntlet.ddl>
+  * Once installed on MacOS/Linux: dotnet <path/to/MSGauntlet.dll>
 * **READ THESE INSTRUCTIONS**
 * Write a bot in a language that supports UDP (i.e. almost any). 
 * Use the network API to spawn a character on the server. 
@@ -48,6 +48,8 @@ The dungeon is randomly generated, and contains a number of items:
 * Messages are sent via UDP. This is a connection-less protocol, that does not guarantee delivery or order. 
 * Connections to port 11000.
   * Note: This will be localhost(127.0.0.1) on your local machine - however address and port should be parameters as these will be different during the challenge phase when connecting to our server.
+
+**Please be aware at initial boot the server is in LOBBY mode and will not accept any API messages until you hit the SPACE BAR on the client window**
 
 ## Client to Server Messages - commands the client can send to the server
 
