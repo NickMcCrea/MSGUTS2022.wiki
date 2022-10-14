@@ -65,7 +65,7 @@ The dungeon is randomly generated, and contains a number of items:
 
 ## Server to Client Messages - information the server sends to clients
 
-* playerjoined:name,posX,posY
+* playerjoined:character_class,display_name,posX,posY
 * playerupdate:posX,posY,health,ammo,hasKey
 * nearbywalls:posX,posY,posX,posY,posX,posY.....  (posX,posY pairs will repeat for every nearby wall segment)
 * nearbyfloors:posX,posY,posX,posY,posX,posY....  (posX,posY pairs will repeat for every nearby floor segment)
@@ -73,7 +73,14 @@ The dungeon is randomly generated, and contains a number of items:
 * nearbyplayer:name,posX,posY
 * exit:posX,posY
 
+# Character Classes
 
+* Warrior - Red
+* Elf - Green
+* Wizard - Yellow
+* Valkyrie - Blue
+
+The above is IMPORTANT - as the keys are coloured to your class. You cannot pick up another classes key.
 
 # Judging Criteria
 
