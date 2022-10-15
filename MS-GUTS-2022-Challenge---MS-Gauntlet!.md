@@ -91,6 +91,12 @@ The above is IMPORTANT - as the keys are coloured to your class. You cannot pick
 * Use C, V, B or N to set the camera to follow the warrior, valkyrie, elf or wizard respectively. 
 * Use X to set the camera back to manual mode. 
 
+# Deathmatch mode
+
+* If you set "deathmatchmode" to true in the config, dungeon generation will be a simple arena with some obstacles.
+* As well as the main dungeon, we will run a deathmatch in a simpler arena, with no exit, and spawning health / ammo / treasure.
+* **This is a good option if you're struggling with pathfinding on the main navigation challenge**
+
 # Judging Criteria
 
 * We will hold a competition at the end of the hackathon to determine our greatest dungeon crawlers, with heats / final depending on the number of contestants.
