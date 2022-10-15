@@ -84,7 +84,7 @@ The above is IMPORTANT - as the keys are coloured to your class. You cannot pick
 
 # Config / Control Options
 
-* There is a config file allowing you to change some options. 
+* There is a config file allowing you to change some options - **GauntletConfig.txt**
 * Dungeon size can be "s", "m", or "l" - useful to make it small during testing.
 * If you enable manual player one / two, the game will spawn a manual player to help with testing. Control with WSAD or IJKL, and left / right ctrl to fire. 
 * Dungeoneditmode - if enabled, no items will spawn. You can hand place everything using numpad 0-7 (exit and items), and F1-F4 (character spawn points)
