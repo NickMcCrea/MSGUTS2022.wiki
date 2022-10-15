@@ -82,6 +82,15 @@ The dungeon is randomly generated, and contains a number of items:
 
 The above is IMPORTANT - as the keys are coloured to your class. You cannot pick up another classes key.
 
+# Config / Control Options
+
+* There is a config file allowing you to change some options. 
+* Dungeon size can be "s", "m", or "l" - useful to make it small during testing.
+* If you enable manual player one / two, the game will spawn a manual player to help with testing. Control with WSAD or IJKL, and left / right ctrl to fire. 
+* Dungeoneditmode - if enabled, no items will spawn. You can hand place everything using numpad 0-7 (exit and items), and F1-F4 (character spawn points)
+* Use C, V, B or N to set the camera to follow the warrior, valkyrie, elf or wizard respectively. 
+* Use X to set the camera back to manual mode. 
+
 # Judging Criteria
 
 * We will hold a competition at the end of the hackathon to determine our greatest dungeon crawlers, with heats / final depending on the number of contestants.
