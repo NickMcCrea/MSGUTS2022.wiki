@@ -70,7 +70,7 @@ The dungeon is randomly generated, and contains a number of items:
 * nearbywalls:posX,posY,posX,posY,posX,posY.....  (posX,posY pairs will repeat for every nearby wall segment)
 * nearbyfloors:posX,posY,posX,posY,posX,posY....  (posX,posY pairs will repeat for every nearby floor segment)
 * nearbyitem:itemType,posX,posY
-* nearbyplayer:name,posX,posY
+* nearbyplayer:character_class,name,posX,posY
 * exit:posX,posY
 
 # Character Classes
